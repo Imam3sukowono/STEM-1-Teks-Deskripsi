@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Menjadi Deskriptor",
+  "description": "Media Pembelajaran Interaktif (MPI) STEM Bahasa Indonesia Kelas VII SMP untuk belajar mengamati objek, mengenali ciri dan struktur, serta menulis teks deskripsi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
